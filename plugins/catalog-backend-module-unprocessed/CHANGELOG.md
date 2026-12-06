@@ -1,5 +1,12 @@
 # @backstage/plugin-catalog-backend-module-unprocessed
 
+## 0.6.19-next.1
+
+### Patch Changes
+
+- bc0e08e: Pending and failed entities are now listed correctly when an entity has been deleted and created again.
+- 0de89aa: Declared the peer dependencies that their dependencies require, so these packages work with package managers that don't hoist dependencies, such as pnpm.
+
 ## 0.6.19-next.0
 
 ### Patch Changes

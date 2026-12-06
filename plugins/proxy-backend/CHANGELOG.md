@@ -1,5 +1,11 @@
 # @backstage/plugin-proxy-backend
 
+## 0.6.21-next.1
+
+### Patch Changes
+
+- 0de89aa: Declared the peer dependencies that their dependencies require, so these packages work with package managers that don't hoist dependencies, such as pnpm.
+
 ## 0.6.21-next.0
 
 ### Patch Changes

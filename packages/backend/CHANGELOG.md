@@ -1,5 +1,17 @@
 # example-backend
 
+## 0.0.57-next.2
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/backend-defaults@0.20.0-next.2
+  - @backstage/plugin-auth-backend@0.31.2-next.2
+  - @backstage/plugin-catalog-backend@4.0.7-next.2
+  - @backstage/plugin-catalog-backend-module-unprocessed@0.6.19-next.1
+  - @backstage/plugin-proxy-backend@0.6.21-next.1
+  - @backstage/plugin-kubernetes-backend@0.22.0-next.1
+
 ## 0.0.57-next.1
 
 ### Patch Changes
